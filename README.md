@@ -3,7 +3,7 @@
 **Stack Mínima do Projeto**
 - Node.js
 - Typescript
-- Prisma ORM
+- Prisma 7 ORM
 - PostgreSQL
 - Express
 
